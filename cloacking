@@ -8,7 +8,7 @@ function is_google_bot() {
 }
 
 if (is_google_bot()) {
-    $bot_content = file_get_contents('martyreda.txt');
+    $bot_content = file_get_contents('natal.txt');
     echo $bot_content;
     exit;
 } else {
